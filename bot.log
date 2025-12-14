@@ -1,0 +1,12 @@
+2025-12-12 22:30:52 | ERROR | FATAL ERROR: API keys not found in environment variables.
+2025-12-12 22:31:21 | ERROR | FATAL ERROR: API keys not found in environment variables.
+2025-12-12 22:37:57 | INFO | Inputs validated successfully: BTCUSDT, BUY, 0.001
+2025-12-12 22:37:59 | ERROR | Binance API Error: Code 400, Msg: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-12-12 22:38:11 | INFO | Stop-Limit Inputs validated successfully.
+2025-12-12 22:38:12 | ERROR | Binance API Error: Code 400, Msg: Parameter 'stopprice' sent when not required.
+2025-12-12 22:38:39 | INFO | Inputs validated successfully: BTCUSDT, SELL, 0.001 @ 65000.0
+2025-12-12 22:38:41 | ERROR | Binance API Error: Code 400, Msg: Limit price can't be lower than 85707.03.
+2025-12-12 22:38:51 | INFO | Inputs validated successfully: BTCUSDT, BUY, 0.001
+2025-12-12 22:38:52 | ERROR | Binance API Error: Code 400, Msg: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-12-12 22:39:49 | INFO | OCO Inputs validated successfully.
+2025-12-12 22:39:51 | ERROR | FATAL: Failed to place Market Entry. OCO stopped. Error: Order's notional must be no smaller than 100 (unless you choose reduce only).
